@@ -77,7 +77,7 @@ Untuk cara instalasi Matplotlib dengan cara piping adalah sebagai berikut
 
 Lalu untuk meng-import library tersebut cukup dengan menulis script seperti dibawah ini
 
-`import matplotlib` atau jika hanya digunakan untuk plotting sederhana bisa dengan cara seperti ini `from matplotlib import pyplot`
+`import matplotlib` atau jika digunakan untuk plotting sederhana bisa seperti ini `from matplotlib import pyplot`
 
 
 ## Seaborn
